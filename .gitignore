@@ -1,0 +1,30 @@
+# Unreal Engine binaries and cache
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build artifacts
+*.pdb
+*.ipdb
+*.iobj
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
